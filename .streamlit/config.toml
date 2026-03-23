@@ -1,0 +1,14 @@
+[theme]
+# A vibrant Indigo color for buttons and interactive elements
+primaryColor = "#4F46E5"
+
+# A deep slate background that reduces eye strain on mobile and desktop
+backgroundColor = "#0F172A"
+
+# A slightly lighter slate for sidebars, cards, and input backgrounds
+secondaryBackgroundColor = "#1E293B"
+
+# Crisp, off-white text for maximum contrast and readability on all devices
+textColor = "#F8FAFC"
+
+font = "sans serif"
